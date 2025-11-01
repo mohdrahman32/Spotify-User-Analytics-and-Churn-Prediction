@@ -1,0 +1,4 @@
+ad_level,churn_rate,users
+"No Ads",26.21,5982
+"High Ads",25.79,1772
+"Low Ads",18.70,246

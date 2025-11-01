@@ -1,0 +1,4 @@
+device_type,avg_skip_rate,users
+Desktop,0.3,2778
+Web,0.3,2623
+Mobile,0.3,2599
